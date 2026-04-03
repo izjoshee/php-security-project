@@ -1,0 +1,99 @@
+/* General page styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    background-color: #ff7043;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 0;
+}
+
+a {
+    color: #ff7043;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Container styling */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Form styling */
+form {
+    margin-top: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button, input[type="submit"] {
+    background-color: #ff7043;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #f4511e;
+}
+
+/* Recipe card style */
+.recipe-card {
+    background: #fff3e0;
+    border-left: 4px solid #ff7043;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.recipe-card h3 {
+    margin: 0;
+}
+
+.recipe-card p {
+    margin: 5px 0;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar a {
+    margin-left: 15px;
+    font-weight: bold;
+}
